@@ -22,7 +22,7 @@ export function SiteFooter() {
             </span>
           </p>
           <p className="footer-note">
-            An independent software foundry, built and run in public by a founder who signs his
+            An independent software foundry, built and run in public, with a signed
             name on every shipment.
           </p>
         </div>
