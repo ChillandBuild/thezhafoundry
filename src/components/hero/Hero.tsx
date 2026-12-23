@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { HeroEmbers } from './HeroEmbers';
 import { ExtrudedZ } from './ExtrudedZ';
 import { MoltenField } from './MoltenField';
@@ -26,6 +27,7 @@ export function Hero() {
           <p className="hero-cta">
             <a className="btn" href="#assay">Run the assay</a>
             <a className="btn btn-ghost" href="#contact">Bring a project</a>
+            <Link className="btn btn-ghost" href="/portfolio">Portfolio</Link>
           </p>
         </div>
         <div className="hero-mark" aria-hidden="true">
